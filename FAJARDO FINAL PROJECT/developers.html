@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skin Bright Beauty Experts | Developers</title>
+
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="loader">
+        <div id="splash" class="bg-dark">
+            <div class="ring"></div>
+            <span class="text-center">SKIN BEAUTY</span>
+        </div>
+    </div>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark p-3 fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="img/logo.png" alt="Logo" width="50" height="50" class="d-inline-block align-text-top">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class=" collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav ms-auto ">
+                        <li class="nav-item">
+                            <a class="nav-link mx-2" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-2" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-2" aria-current="page" href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-2" href="personnel.html">Personnel</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-2 active" href="developers.html">Developer</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-2" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="developers mt-5" id="developers">
+        <div class="container">
+            <div class="section-header text-center mt-5 mb-5">
+                <h3>Developer</h3>
+            </div>
+            <div class="row mt-5">
+                
+                
+                <div class="col-lg-4 col-md-4 col-sm-12 mb-5">
+                    <div class="card">
+                        <img src="img/Developer2.jpg" alt="..." class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Amiel Fajardo</h5>
+							<p> Developer, Designer, Debugger, and Web Documenter </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="text-center text-white bg-dark pt-5">
+        <div class="container pb-0">
+            <div class="footer_top_1">
+                <h3>Skin Bright Beauty Experts</h3>
+                <p>Glow like never before!✨ Visit the best skincare clinic in San Pablo, Laguna!</p>
+                <h6>
+                    <p>Call us for an appointment</p>
+                    <a class="col_2" href="#" style="color: #D5B981;">0928-270-5414</a>
+                </h6>
+                <h6>
+                    <p>Or send us an email</p>
+                    <a class="col_2" href="#" style="color: #D5B981;">skinbrightbeautyexperts@gmail.com</a>
+                </h6>
+            </div>
+            <section class="mb-4">
+                <p>Follow us on social media</p>
+                <a class="btn btn-outline-light btn-floating m-1 rounded-circle" href="https://www.facebook.com/profile.php?id=61553629974928" role="button"><i
+                        class='bx bxl-facebook'></i></a>
+                <a class="btn btn-outline-light btn-floating m-1 rounded-circle" href="https://mail.google.com/mail/u/0/?pli=1#search/skinbrightbeautyexperts@gmail.com"><i
+                        class='bx bx-envelope'></i></a>
+                <a class="btn btn-outline-light btn-floating m-1 rounded-circle" href="https://www.instagram.com/skinbrightbeautyexperts_spc/" role="button"><i
+                        class='bx bxl-instagram'></i></a>
+            </section>
+        </div>
+        <div class="text-center p-3">
+            © 2023 Copyright:
+            <a class="text-white" href="index.html">Skin Bright Beauty Experts</a>
+        </div>
+    </footer>
+
+    <a id="backtop" href="#"><i class='bx bx-chevron-up'></i></a>
+    <script>
+        var btn = document.getElementById("backtop")
+
+        window.onscroll = function () { myFunction() }
+
+        function myFunction() {
+            if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) {
+                btn.style.visibility = "visible";
+                btn.style.opacity = "1";
+            } else {
+                btn.style.visibility = "hidden";
+                btn.style.opacity = "0";
+            }
+        }
+    </script>
+
+    <script src="bootstrap/js/bootstrap.bundle.js"></script>
+    
+</body>
+</html>
